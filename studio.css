@@ -15,3 +15,5 @@ body[data-route="work"] .world-image{transform:translate(calc(var(--mx)*-13px),c
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}.sculpture,.world-image,.light-orb{translate:none!important}.room.enter{opacity:1;transform:none;filter:none}.page-transition{display:none}}
 
 @media (min-width:1000px) and (max-height:680px){.interface{min-height:730px;height:auto}.gallery{height:360px}.portal-area{margin-top:5px}}
+
+.design-icon:before{width:13px;height:13px;border-radius:4px;transform:rotate(45deg)}.design-icon:after{width:6px;height:6px;border-radius:2px;transform:rotate(45deg);background:#dce7fa}.dock a.studio-dock-link{width:98px;background:linear-gradient(145deg,#fff,#d5e4fc);color:#345ca4;border:1px solid #fff}.dock a.studio-dock-link:hover{background:#fff;box-shadow:0 6px 12px #647fbc34}@media(max-width:650px){.dock a,.dock a.studio-dock-link{width:clamp(44px,14.4vw,70px)}.dock a.studio-dock-link span:last-child{font-size:.58rem}.dock{gap:2px}}@media(max-width:360px){.dock a,.dock a.studio-dock-link{width:49px}.dock a.studio-dock-link span:last-child{font-size:.55rem}}

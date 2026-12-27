@@ -1,8 +1,28 @@
 {
   "rewrites": [
-    {"source": "/projekty", "destination": "/index.html"},
-    {"source": "/sluzby", "destination": "/index.html"},
-    {"source": "/cenik", "destination": "/index.html"},
-    {"source": "/kontakt", "destination": "/index.html"}
+    {
+      "source": "/projekty",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sluzby",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cenik",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/kontakt",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/studio",
+      "destination": "/builder.html"
+    },
+    {
+      "source": "/navrh",
+      "destination": "/builder.html"
+    }
   ]
 }
